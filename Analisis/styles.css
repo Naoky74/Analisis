@@ -1,0 +1,150 @@
+:root {
+  /* Nueva paleta clara estilo "Modern Lab" */
+  --bg-deep: #f8fafc;
+  --bg-card: #ffffff;
+  --bg-card2: #f1f5f9;
+  --bg-panel: #e2e8f0;
+  --border: #cbd5e1;
+  --border-light: #e2e8f0;
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --accent: #2563eb;
+  --accent-light: #60a5fa;
+  --accent-dim: #dbeafe;
+  
+  /* Colores de los métodos */
+  --pf-color: #2563eb;
+  --pf-bg: rgba(37, 99, 235, 0.1);
+  --nr-color: #059669;
+  --nr-bg: rgba(5, 150, 105, 0.1);
+  --se-color: #d97706;
+  --se-bg: rgba(217, 119, 6, 0.1);
+  --sm-color: #7c3aed;
+  --sm-bg: rgba(124, 58, 237, 0.1);
+  --graph-grid: #e2e8f0;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-main);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.site-header {
+  background: var(--accent);
+  color: white;
+  padding: 3rem 1rem;
+  text-align: center;
+  border-bottom: 4px solid var(--primary);
+}
+
+.header-label {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.7rem;
+  color: var(--primary);
+  font-weight: 800;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.layout {
+  display: flex;
+  flex: 1;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.sidebar {
+  width: 260px;
+  background: white;
+  border-right: 1px solid var(--border);
+  padding: 2rem 1rem;
+  position: sticky;
+  top: 0;
+  height: calc(100vh - 180px);
+  overflow-y: auto;
+}
+
+.nav-link {
+  display: block;
+  padding: 0.6rem 1rem;
+  color: var(--text-muted);
+  text-decoration: none;
+  border-radius: 6px;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+
+.nav-link:hover {
+  background: #f1f5f9;
+  color: var(--primary);
+}
+
+.content { flex: 1; padding: 2rem; }
+
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.card-header {
+  padding: 1.2rem 1.5rem;
+  background: #fcfdfe;
+  border-bottom: 1px solid var(--border);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.card-header h2 { margin: 0; font-size: 1.25rem; }
+
+.method-tag {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  text-transform: uppercase;
+}
+
+.pf { background: #dbeafe; color: #1e40af; }
+.nr { background: #d1fae5; color: #065f46; }
+
+.table-wrap {
+  margin: 1rem 0;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+table { width: 100%; border-collapse: collapse; }
+th { background: #f8fafc; padding: 12px; text-align: left; font-size: 0.75rem; color: var(--text-muted); border-bottom: 1px solid var(--border); }
+td { padding: 10px 12px; border-bottom: 1px solid #f1f5f9; font-family: 'JetBrains Mono', monospace; font-size: 0.85rem; }
+
+.result-box {
+  background: #f0f7ff;
+  border-left: 4px solid var(--primary);
+  padding: 1rem;
+  margin: 1rem 0;
+  font-size: 0.95rem;
+}
+
+.plot-container { height: 400px; margin-top: 1.5rem; }
+
+.site-footer {
+  padding: 3rem;
+  background: #f1f5f9;
+  text-align: center;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border);
+}
